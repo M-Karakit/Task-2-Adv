@@ -1,0 +1,232 @@
+.hero-container {
+    width: 100%;
+    padding: 0 8.5937vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6rem;
+
+    .images-container {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 0.2rem solid #262626;
+        box-shadow: 0 0 0 0.4rem #FFBE99;
+
+        .second{
+            position: absolute;
+            z-index: 2;
+        }
+
+        &::before {  
+            content: '';
+            position: absolute;
+            width: 2rem;
+            height: 2rem;
+            background-color: white;
+            border: 0.2rem solid #262626;
+            border-radius: 50%;
+            top: -1rem;
+            left: -1rem;
+            z-index: 3;
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            width: 2rem;
+            height: 2rem;
+            background-color: white;
+            border: 0.2rem solid #262626;
+            border-radius: 50%;
+            top: -1rem;
+            right: -1rem;
+            z-index: 3;
+        }
+
+        .first::before {
+            content: '';
+            position: absolute;
+            width: 2rem;
+            height: 2rem;
+            background-color: white;
+            border: 0.2rem solid #262626;
+            border-radius: 50%;
+            bottom: -1rem;
+            left: -1rem;
+            z-index: 3;
+        }
+
+        .first::after {
+            content: '';
+            position: absolute;
+            width: 2rem;
+            height: 2rem;
+            background-color: white;
+            border: 0.2rem solid #262626;
+            border-radius: 50%;
+            bottom: -1rem;
+            right: -1rem;
+            z-index: 3;
+        }
+    }
+
+    .hero-text-container{
+        max-width: 76.5rem;
+
+        .hero-welcome {
+            width: fit-content;
+            font-size: 2.2rem;
+            padding-bottom: 0.6rem;
+            border-bottom: 0.2rem solid #262626;
+        }
+
+        .hero-title {
+            font-size: 5.4rem;
+            font-weight: 800;
+            margin-bottom: 3rem;
+
+            span {
+                color: #FF8D4D;
+            }
+        }
+
+        .hero-description {
+            font-size: 2rem;
+        }
+
+        .sub-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 6rem;
+            padding: 2.4rem 5rem;
+            border: 0.2rem solid #262626;
+            border-radius: 1.2rem;
+            box-shadow: 0.8rem 0.8rem 0 #FFBE99;
+
+            .value {
+                font-size: 4.4rem;
+                font-weight: 800;
+            }
+
+            .lable {
+                font-size: 1.8rem;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1440px) and (min-width: 993px){
+    .hero-container {
+        padding: 0 5.5555vw;
+        gap: 5rem;
+
+        .images-container {
+
+            .first img{
+                width: 61.6rem;
+            }
+
+            .second img{
+                width: 46.678rem;
+            }
+        }
+
+        .hero-text-container{
+            max-width: 61.5rem;
+
+            .hero-welcome {
+                font-size: 1.8rem;
+            }
+
+            .hero-title {
+                font-size: 4rem;
+                margin-bottom: 2rem;
+            }
+
+            .hero-description {
+                font-size: 1.6rem;
+            }
+
+            .sub-container {
+                margin-top: 5rem;
+                padding: 2rem 4rem;
+                border: 0.2rem solid #262626;
+                border-radius: 1rem;
+                box-shadow: 0.6rem 0.6rem 0 #FFBE99;
+
+                .value {
+                    font-size: 3.4rem;
+                }
+
+                .lable {
+                    font-size: 1.6rem;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    .hero-container {
+        padding: 0 1.6rem;
+        flex-direction: column;
+        gap: 4rem;
+
+        .images-container {
+            .first img{
+                width: 35.8rem;
+            }
+
+            .second img{
+                width: 28.227rem;
+            }
+        }
+
+        .hero-text-container{
+            text-align: center;
+            max-width: 76.5rem;
+
+            .hero-welcome {
+                margin: 0 auto;
+                font-size:1.6rem;
+            }
+
+            .hero-title {
+                font-size: 3rem;
+                margin-bottom: 1.8rem;
+            }
+
+            .hero-description {
+                font-size: 1.6rem;
+            }
+
+            .sub-container {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                margin-top: 4rem;
+                padding: 4rem;
+                gap: 4rem;
+                border-radius: 1rem;
+                box-shadow: 0.4rem 0.4rem 0 #FFBE99;
+
+                .val-cont{
+                    width: 100%;
+                    padding-bottom: 2rem;
+                    border-bottom: 0.2rem solid #262626;
+                }
+
+                .value {
+                    font-size: 3.4rem;
+                }
+
+                .lable {
+                    font-size: 1.6rem;
+                }
+            }
+        }
+    }
+}

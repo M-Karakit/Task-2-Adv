@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Outfit', sans-serif;
+}
+
+body {
+  background-color: #FFF5F0;
+}
+
+.raleway {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+}
+
+.grey-10{
+  color: #1A1A1A;
+}
+
+.grey-15{
+  color: #262626;
+}
+
+.grey-20{
+  color: #333333;
+}
+
+.grey-30{
+  color: #4C4C4D;
+}
+
+.grey-40{
+  color: #656567;
+}
+
+.bg-orange-65{
+  background-color: #FF8D4D;
+}
+
+.bg-orange-75{
+  background-color: #FFAE80;
+}
+
+.bg-orange-80{
+  background-color: #FFBE99;
+}
+
+.bg-orange-95{
+  background-color: #FFEFE5;
+}
+
+.bg-orange-90{
+  background-color: #FFDECC;
+}
+
+.bg-orange-97{
+  background-color: #FFF5F0;
+}
+
+.line-height-130{
+  line-height: 130%;
+}
+
+.line-height-150{
+  line-height: 150%;
+}

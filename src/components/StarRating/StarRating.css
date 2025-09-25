@@ -1,0 +1,22 @@
+.star-rating {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 3rem;
+}
+
+.star-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.star-filled {
+    opacity: 1;
+}
+
+.star-empty {
+    opacity: 0.3;
+}

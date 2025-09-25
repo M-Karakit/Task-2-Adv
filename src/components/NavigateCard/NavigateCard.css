@@ -1,0 +1,115 @@
+.navigate-card {
+    width: 100%;
+    background-color: #ffffff;
+    text-align: center;
+    padding: 8rem;
+    border: 0.2rem solid #262626;
+    border-radius: 1.2rem;
+    box-shadow: 0.6rem 0.6rem 0 0.2rem #1E1E1E;
+
+    .title {
+        font-size: 4.8rem;
+        font-weight: 700;
+        margin-bottom: 3rem;
+    }
+
+    .line img {
+        width: 100%;
+        max-width: 61.3rem;
+        height: auto;
+    }
+
+    .subtitle {
+        font-size: 2rem;
+        max-width: 61.3rem;
+        margin-top: 5rem;
+        margin-bottom: 8rem;
+        min-height: 12rem;
+    }
+
+    .btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 2rem;
+        gap: 1rem;
+        width: 100%;
+        padding: 1.8rem 0;
+        text-align: center;
+        border: 0.2rem solid #262626;
+        border-radius: 1rem;
+        box-shadow: 0.4rem 0.4rem 0 0.2rem #1E1E1E;
+        outline: none;
+    }
+}
+
+@media screen and (max-width: 1440px) and (min-width: 993px){
+    .navigate-card {
+        padding: 6rem;
+        border-radius: 1rem;
+        box-shadow: 0.4rem 0.4rem 0 0.2rem #1E1E1E;
+
+        .title {
+            font-size: 3.4rem;
+            margin-bottom: 2.4rem;
+        }
+
+        .line img {
+            width: 100%;
+            max-width: 50rem;
+        }
+
+        .subtitle {
+            font-size: 1.6rem;
+            max-width: 50rem;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 4rem;
+            margin-bottom: 6rem;
+            min-height: 9.6rem;
+        }
+
+        .btn {
+            font-size: 1.8rem;
+            padding: 1.8rem 0;
+            text-align: center;
+            border-radius: 0.8rem;
+            box-shadow: 0.2rem 0.2rem 0 0.2rem #1E1E1E;
+        }
+    }
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    .navigate-card {
+        padding: 4rem;
+        border-radius: 1rem;
+        box-shadow: 0.4rem 0.4rem 0 0.1rem #1E1E1E;
+
+        .title {
+            font-size: 2.8rem;
+            margin-bottom: 2rem;
+        }
+
+        .line img {
+            width: 100%;
+            max-width: 27.8rem;
+        }
+
+        .subtitle {
+            font-size: 1.6rem;
+            max-width: 27.8rem;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 3rem;
+            margin-bottom: 4rem;
+            min-height: 14.4rem;
+        }
+
+        .btn {
+            font-size: 1.6rem;
+            padding: 1.6rem 0;
+            border-radius: 0.6rem;
+            box-shadow: 0.2rem 0.2rem 0 0.1rem #1E1E1E;
+        }
+    }
+}

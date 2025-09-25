@@ -1,0 +1,113 @@
+.banner {
+    padding: 1.4rem 0;
+    border: 0.2rem solid #262626;
+    border-radius: 0.8rem;
+    margin: 1.8rem 5rem 0;
+    position: relative;
+    overflow: hidden;
+
+    .content {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1.4rem;
+
+        p {
+            font-size: 2rem;
+        }
+    }
+
+    .abs-1 {
+        position: absolute;
+        top: 0;
+        left: 27.15260vw;
+    }
+
+    .abs-2 {
+        position: absolute;
+        bottom: 0;
+        left: 63.26666vw;
+    }
+
+    .abs-3 {
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+
+    .abs-4 {
+        position: absolute;
+
+        top: 0;
+        right: 0;
+    }
+}
+
+@media screen and (max-width: 1440px) and (min-width: 993px){
+    .banner {
+        padding: 1.2rem 0;
+        margin: 1.6rem 5rem 0;
+        border-radius: 0.6rem;
+
+        .content {
+            p {
+                font-size: 1.6rem;
+            }
+        }
+
+        .abs-1 {
+            width: 5rem;
+            position: absolute;
+            top: -1rem;
+            left: 20.3vw;
+        }
+
+        .abs-2 {
+            position: absolute;
+            top: 3.1rem;
+            left: 63.26666vw;
+        }
+    } 
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    .banner {
+        padding: 1.2rem 0;
+        margin: 5.2rem 1.7rem 0;
+        border-radius: 0.6rem;
+
+        .content {
+            p {
+                font-size: 1.6rem;
+            }
+        }
+
+        .abs-1 {
+            width: 5rem;
+            position: absolute;
+            top: -1.1rem;
+            left: -4px;
+        }
+
+        .abs-2 {
+            width: 5rem;
+            position: absolute;
+            top: 2.4rem;
+            left: 325px;
+        }
+
+        .abs-3 {
+            width: 5rem;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .abs-4 {
+            width: 5rem;
+            position: absolute;
+            top: 0;
+            right: 0;
+        }
+    } 
+}

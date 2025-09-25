@@ -1,0 +1,87 @@
+.testimonial-card {
+    width: var(--card-width-fixed);
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 0.2rem solid #262626;
+    border-radius: 1.2rem;
+    box-shadow: 0.6rem 0.6rem 0 #1E1E1E;
+    padding: 5rem;
+    background-color: #ffffff;
+    flex-shrink: 0;
+}
+
+.avatar {
+    border: 0.1rem solid #333333;
+    border-radius: 50%;
+    padding: 1rem;
+    margin-bottom: 1.2rem;
+}
+
+.name {
+    font-size: 2.4rem;
+    font-weight: 600;
+    margin-bottom: 3rem;
+}
+
+.comment {
+    font-size: 2rem;
+    max-width: 32.533rem;
+}
+
+@media screen and (max-width: 1440px) and (min-width: 993px){
+    .testimonial-card {
+        border-radius: 1rem;
+        box-shadow: 0.4rem 0.4rem 0 #1E1E1E;
+        padding: 4rem;
+    }
+
+    .avatar {
+        padding: 0.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .avatar img {
+        width: 5rem;
+    }
+
+    .name {
+        font-size: 2rem;
+        margin-bottom: 2.4rem;
+    }
+
+    .comment {
+        font-size: 1.6rem;
+        max-width: 26rem;
+    }
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    .testimonial-card {
+        border-radius: 1rem;
+        box-shadow: 0.4rem 0.4rem 0 #1E1E1E;
+        padding: 3rem;
+    }
+
+    .avatar {
+        padding: 0.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .avatar img {
+        width: 5rem;
+    }
+
+    .name {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    .comment {
+        font-size: 1.6rem;
+        max-width: 29.8rem;
+    }
+}

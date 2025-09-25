@@ -1,0 +1,18 @@
+.white-space {
+    margin-top: 20rem;
+    padding: 0 8.54166vw;
+}
+
+@media screen and (max-width: 1440px) and (min-width: 993px){
+    .white-space {
+        margin-top: 15rem;
+        padding: 0 5.5555vw;
+    }
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    .white-space {
+        margin-top: 8rem;
+        padding: 0 4.1025vw;
+    }
+}

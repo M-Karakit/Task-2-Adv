@@ -1,0 +1,110 @@
+.faq-item {
+    width: 100%;
+    padding: 4rem;
+    border: 0.2rem solid #262626;
+    border-radius: 1.2rem;
+}
+
+.faq-item.open {
+    background-color: #FFFFFF;
+}
+
+.faq-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+}
+
+.faq-header h3 {
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.8rem;
+    border: 0.2rem solid #262626;
+    border-radius: 0.6rem;
+}
+
+.faq-answer {
+    max-width: 62rem;
+    border-top: 0.2rem solid #262626; 
+    padding-top: 2.4rem;
+    margin-top: 2.4rem;
+}
+
+.faq-answer p {
+    font-size: 2rem;
+}
+
+@media screen and (max-width: 1440px) and (min-width: 993px){
+    .faq-item {
+        padding: 3.4rem 3rem;
+        border-radius: 1rem;
+    }
+
+    .faq-header {
+        gap: 2.4rem;
+    }
+
+    .faq-header h3 {
+        font-size: 1.8rem;
+    }
+
+    .icon {
+        padding: 0.6rem;
+        border-radius: 0.4rem;
+    }
+
+    .icon img {
+        width: 2rem;
+    }
+
+    .faq-answer {
+        max-width: 50.4rem;
+        padding-top: 2rem;
+        margin-top: 2rem;
+    }
+
+    .faq-answer p {
+        font-size: 1.6rem;
+    }
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    .faq-item {
+        padding: 3rem 2.4rem;
+        border-radius: 1rem;
+    }
+
+    .faq-header {
+        gap: 1rem;
+    }
+
+    .faq-header h3 {
+        font-size: 1.8rem;
+    }
+
+    .icon {
+        padding: 0.6rem;
+        border-radius: 0.4rem;
+    }
+
+    .icon img {
+        width: 2rem;
+    }
+
+    .faq-answer {
+        min-width: 31rem;
+        padding-top: 2.4rem;
+        margin-top: 2.4rem;
+    }
+
+    .faq-answer p {
+        font-size: 1.6rem;
+    }
+}

@@ -1,0 +1,320 @@
+footer {
+    padding: 0 5rem;
+    margin-top: 20rem;
+    margin-bottom: 5rem;
+}
+
+.footer-container {
+    width: 100%;
+    padding: 10rem 11.3rem 4rem;
+    background-color: #ffffff;
+    border: 0.2rem solid #262626;
+    border-radius: 1.2rem;
+    box-shadow: 0.6rem 0.6rem 0 0.2rem #1E1E1E;
+
+    .top {
+        display: flex;
+        gap: 8rem;
+    }
+
+    .description {
+        font-size: 2rem;
+        max-width: 51.9rem;
+        margin-top: 2rem;
+    }
+
+    .info-list {
+        display: flex;
+        flex-direction: column;
+        gap: 2.4rem;
+        margin-top: 5rem;
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+
+            .icon {
+                padding: 0.8rem;
+            }
+
+            .info-text {
+                font-size: 2rem;
+            }
+        }
+    }
+
+    .right-side {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+
+        .footer-column {
+
+            .title {
+                font-size: 2rem;
+                font-weight: 600;
+                margin-bottom: 2.4rem;
+            }
+
+            ul li {
+                font-size: 2rem;
+                list-style: none;
+                margin-bottom: 1.4rem;
+            }
+        }
+    }
+
+    .bottom {
+
+        .middle {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 3rem 0;
+            margin-top: 5rem;
+            border-top: 0.1rem solid #262626;
+            border-bottom: 0.1rem solid #262626;
+
+            .terms {
+                display: flex;
+                gap: 1.6rem;
+
+                p {
+                    font-size: 1.8rem;
+                }
+
+                .padding-x {
+                    padding: 0 1.6rem;
+                    border-left: 0.2rem solid #262626;
+                    border-right: 0.2rem solid #262626;
+                }
+            }
+        }
+
+        .social {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1.4rem;
+        }
+
+
+        .social-icons {
+            padding: 1.6rem;
+            border: 0.2rem solid #262626;
+            border-radius: 0.8rem;
+        }
+
+        .copyright {
+            text-align: center;
+            font-size: 1.8rem;
+            margin-top: 3rem;
+        }
+    }
+}
+
+@media screen and (max-width: 1440px) and (min-width: 993px){
+    footer {
+        margin-top: 15rem;
+        margin-bottom: 4rem;
+    }
+
+    .footer-container {
+        padding: 8rem 8rem 4rem;
+
+        .description {
+            font-size: 1.6rem;
+            max-width: 39.3rem;
+            margin-top: 1.6rem;
+        }
+
+        .info-list {
+            gap: 2rem;
+            margin-top: 4rem;
+
+            .info-item {
+                .icon {
+                    padding: 0.6rem;
+                }
+
+                .info-text {
+                    font-size: 1.6rem;
+                }
+            }
+        }
+
+        .right-side {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+
+            .footer-column {
+
+                .title {
+                    font-size: 1.6rem;
+                    margin-bottom: 2rem;
+                }
+
+                ul li {
+                    font-size: 1.6rem;
+                }
+            }
+        }
+
+        .bottom {
+
+            .middle {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 2rem 0;
+                margin-top: 4rem;
+
+                .terms {
+                    gap: 1rem;
+
+                    p {
+                        font-size: 1.6rem;
+                    }
+
+                    .padding-x {
+                        padding: 0 1rem;
+                    }
+                }
+            }
+
+            .social-icons {
+                padding: 1.4rem;
+                border-radius: 0.6rem;
+
+                img {
+                    width: 2rem;
+                }
+            }
+
+            .copyright {
+                font-size: 1.6rem;
+                margin-top: 2rem;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    footer {
+        padding: 0 1.6rem;
+        margin-top: 8rem;
+        margin-bottom: 2rem;
+    }
+
+    .footer-container {
+        padding: 6rem 3rem 3rem;
+
+        .top {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 4rem;
+
+            .logo {
+                text-align: center;
+            }
+        }
+
+        .description {
+            font-size: 1.6rem;
+            margin-top: 1.6rem;
+            text-align: center;
+        }
+
+        .info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            margin-top: 4rem;
+
+            .info-item {
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+
+                .icon {
+                    padding: 0.6rem;
+                }
+
+                .info-text {
+                    font-size: 1.6rem;
+                }
+            }
+        }
+
+        .right-side {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(2, auto);  
+            grid-auto-flow: column;
+            gap: 5rem 3rem;
+
+            .footer-column {
+
+                .title {
+                    font-size: 1.6rem;
+                    margin-bottom: 2rem;
+                }
+
+                ul li {
+                    font-size: 1.6rem;
+                    margin-bottom: 1.4rem;
+                }
+            }
+        }
+
+        .bottom {
+
+            .middle {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding: 1.6rem 0;
+                margin-top: 3rem;
+                gap: 3rem;
+
+                .terms {
+                    gap: 0.6rem;
+
+                    p {
+                        width: max-content;
+                        font-size: 1.4rem;
+                    }
+
+                    .padding-x {
+                        padding: 0 0.6rem;
+                    }
+                }
+            }
+
+            .social {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 1rem;
+            }
+
+
+            .social-icons {
+                padding: 1.2rem;
+                border-radius: 0.6rem;
+
+                img {
+                    width: 2rem;
+                }
+            }
+
+            .copyright {
+                font-size: 1.4rem;
+                margin-top: 1.6rem;
+            }
+        }
+    }
+}

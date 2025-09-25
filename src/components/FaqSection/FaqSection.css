@@ -1,0 +1,29 @@
+.faq-cards-container {
+    column-count: 2;
+    column-gap: 5rem;
+}
+
+.faq-cards-container > * {
+    break-inside: avoid;
+    margin-bottom: 3rem;
+}
+
+@media screen and (max-width: 1440px) and (min-width: 993px){
+    .faq-cards-container {
+        column-gap: 4rem;
+    }
+
+    .faq-cards-container > * {
+        margin-bottom: 2.4rem;
+    }
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    .faq-cards-container {
+        column-count: 1;
+    }
+
+    .faq-cards-container > * {
+        margin-bottom: 2rem;
+    }
+}
