@@ -1,9 +1,9 @@
 import React from 'react'
 import './Section.css'
 
-const Section = ({children}) => {
+const Section = ({children, className = ''}) => {
   return (
-    <section className='white-space'>
+    <section className={`white-space ${className}`}>
         {children}
     </section>
   )

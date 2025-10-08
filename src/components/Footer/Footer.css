@@ -208,6 +208,8 @@ footer {
 
     .footer-container {
         padding: 6rem 3rem 3rem;
+        max-width: 50rem;
+        margin: 0 auto;
 
         .top {
             display: flex;

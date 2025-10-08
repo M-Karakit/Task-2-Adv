@@ -1,0 +1,29 @@
+.slider-wrapper {
+    width: 100%;
+}
+
+.slider-viewport {
+    width: 100%;
+    padding-right: 1rem;
+    overflow: hidden;
+}
+
+.slider-track {
+    display: flex;
+    padding: 4rem 0 2rem;
+    transition: transform 0.5s ease-in-out; 
+}
+
+.slider-item {
+    display: flex;
+    transition: transform 0.5s ease-in-out; 
+    align-items: stretch;
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    .slider-viewport {
+        width: 100%;
+        overflow: hidden;
+        padding: 4rem 2rem 2rem 0;
+    }
+}

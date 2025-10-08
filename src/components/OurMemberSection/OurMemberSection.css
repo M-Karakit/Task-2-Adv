@@ -1,0 +1,156 @@
+.our-member-section {
+    .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+    }
+
+    .our-member-card {
+        padding: 5rem;
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 3rem;
+
+            .name-avatar {
+                display: flex;
+                align-items: center;
+                gap: 2.75rem;
+
+                img {
+                    width: 10rem;
+                }
+
+                .person-name  {
+                    font-size: 3rem;
+                    font-weight: 800;
+                }
+            }
+
+            .icon {
+                padding: 1.6rem;
+                border: 0.2rem solid #262626;
+                border-radius: 0.8rem;
+            }
+        }
+
+        .card-content {
+            padding: 3rem;
+            border: 0.2rem solid #262626;
+            border-radius: 1.2rem;
+
+            .qualification {
+                font-size: 2.4rem;
+                font-weight: 600;
+                margin-bottom: 2rem;
+            }
+
+            .description {
+                font-size: 2rem;
+            }
+        }
+    }
+}
+
+.our-member-section .header-container .sub-title {
+    max-width: 109.6rem !important;
+}
+
+@media screen and (max-width: 1440px) and (min-width: 993px){
+    .our-member-section {
+        .container {
+            gap: 4rem;
+        }
+
+        .our-member-card {
+            padding: 4rem;
+
+            .card-header {
+                margin-bottom: 2.4rem;
+
+                .name-avatar {
+                    gap: 2.2rem;
+
+                    img {
+                        width: 8rem;
+                    }
+
+                    .person-name  {
+                        font-size: 2.4rem;
+                    }
+                }
+
+                .icon {
+                    padding: 1.4rem;
+                    border-radius: 0.6rem;
+                }
+            }
+
+            .card-content {
+                padding: 2.4rem;
+                border-radius: 1rem;
+
+                .qualification {
+                    font-size: 2rem;
+                    margin-bottom: 1.6rem;
+                }
+
+                .description {
+                    font-size: 1.6rem;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    .our-member-section {
+        .container {
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        .our-member-card {
+            padding: 3rem;
+            max-width: 50rem;
+            margin: 0 auto;
+
+            .card-header {
+                margin-bottom: 2.4rem;
+
+                .name-avatar {
+                    gap: 1rem;
+
+                    img {
+                        width: 6rem;
+                    }
+
+                    .person-name  {
+                        font-size: 2rem;
+                    }
+                }
+
+                .icon {
+                    padding: 1.4rem;
+                    border-radius: 0.6rem;
+                }
+            }
+
+            .card-content {
+                padding: 2rem;
+                border-radius: 1rem;
+
+                .qualification {
+                    font-size: 2rem;
+                    margin-bottom: 1.2rem;
+                }
+
+                .description {
+                    font-size: 1.6rem;
+                }
+            }
+        }
+    }
+}

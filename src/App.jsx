@@ -1,66 +1,24 @@
-import Banner from './components/Banner/Banner';
-import Footer from './components/Footer/Footer'
-import Header from './components/Header/Header'
-import Main from './components/Main/Main'
-
+import { Route, Routes } from 'react-router-dom';
+import Home from "./Pages/Home/Home.jsx";
+import NavBar from "./components/NavBar/NavBar.jsx";
+import Banner from "./components/Banner/Banner.jsx";
+import Footer from "./components/Footer/Footer.jsx";
+import {footerColumns, footerInfo, socialIcons} from "./Data/FooterData/FooterData.jsx";
+import About from "./Pages/About/About.jsx";
+import Academics from "./Pages/Academics/Academics.jsx";
 
 function App() {
-  const footerColumns = [
-    {
-      title: 'Home',
-      links: ['Features', 'Our Testimonials', 'FAQ']
-    },
-    {
-      title: 'About Us',
-      links: ['Our Mission', 'Our Vision', 'Awards and Recognitions', 'History', 'Teachers']
-    },
-    {
-      title: 'Academics',
-      links: ['Special Features', 'Gallery']
-    },
-    {
-      title: 'Contact Us',
-      links: ['Information', 'Map & Direction']
-    },
-  ];
-
-  const footerInfo = [
-    {
-      icon: '/assets/imgs/mail.svg',
-      text: 'hello@littlelearners.com'
-    },
-    {
-      icon: '/assets/imgs/phone.svg',
-      text: '+91 91813 23 2309'
-    },
-    {
-      icon: '/assets/imgs/location.svg',
-      text: 'Somewhere in the World'
-    }
-  ];
-
-  const socialIcons = [
-    {
-      icon: '/assets/imgs/facebook.svg'
-    },
-    {
-      icon: '/assets/imgs/twitter.svg'
-    },
-    {
-      icon: '/assets/imgs/linkedin.svg'
-    },
-  ]
 
   return (
     <>
-      <Header></Header>
-      <Main></Main>
-      <Footer
-        info={footerInfo}
-        columns={footerColumns}
-        socialIcons={socialIcons}
-      >
-      </Footer>
+        <Banner></Banner>
+        <NavBar></NavBar>
+        <Routes>
+          <Route path='/' element= {<Home />} />
+          <Route path='/about' element= {<About />} />
+          <Route path='/academic' element= {<Academics />} />
+        </Routes>
+        <Footer info={footerInfo} columns={footerColumns} socialIcons={socialIcons}></Footer>
     </>
 
   )

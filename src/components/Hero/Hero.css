@@ -14,9 +14,19 @@
         border: 0.2rem solid #262626;
         box-shadow: 0 0 0 0.4rem #FFBE99;
 
+        .first {
+            img {
+                width: 39.84375vw;
+            }
+        }
+
         .second{
             position: absolute;
             z-index: 2;
+
+            img {
+                width: 29.1041vw;
+            }
         }
 
         &::before {  
@@ -97,23 +107,28 @@
         }
 
         .sub-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
             margin-top: 6rem;
-            padding: 2.4rem 5rem;
+            gap: 1.3rem;
+            padding: 2.4rem 2.60416667vw;
             border: 0.2rem solid #262626;
             border-radius: 1.2rem;
-            box-shadow: 0.8rem 0.8rem 0 #FFBE99;
+            box-shadow: 0.8rem 0.8rem 0 0.1rem #FFBE99;
 
-            .value {
-                font-size: 4.4rem;
-                font-weight: 800;
-            }
+            .val-content {
+                width: 11.09375vw;
 
-            .lable {
-                font-size: 1.8rem;
+                .value {
+                    font-size: 4.4rem;
+                    font-weight: 800;
+                }
+
+                .lable {
+                    font-size: 1.8rem;
+                }
             }
+            
         }
     }
 }
@@ -126,11 +141,12 @@
         .images-container {
 
             .first img{
-                width: 61.6rem;
+                width: 42.7083333vw;
+                height: 46.0416667vw;
             }
 
             .second img{
-                width: 46.678rem;
+                width: 32.3665vw;
             }
         }
 
@@ -152,17 +168,22 @@
 
             .sub-container {
                 margin-top: 5rem;
-                padding: 2rem 4rem;
+                padding: 2rem 2.7777777vw;
+                gap: 1rem;
                 border: 0.2rem solid #262626;
                 border-radius: 1rem;
                 box-shadow: 0.6rem 0.6rem 0 #FFBE99;
 
-                .value {
-                    font-size: 3.4rem;
-                }
+                .val-content {
+                    width: 11.9215278vw;
 
-                .lable {
-                    font-size: 1.6rem;
+                    .value {
+                        font-size: 3.4rem;
+                    }
+
+                    .lable {
+                        font-size: 1.6rem;
+                    }
                 }
             }
         }
@@ -177,11 +198,16 @@
 
         .images-container {
             .first img{
-                width: 35.8rem;
+                width: 91.7948718vw;
+                height: 105.128205vw;
+                max-height: 60rem;
+
+                max-width: 60rem;
             }
 
             .second img{
-                width: 28.227rem;
+                width: 72.3769231vw;
+                max-width: 50rem;
             }
         }
 
@@ -204,16 +230,14 @@
             }
 
             .sub-container {
-                display: flex;
-                flex-direction: column;
-                justify-content: center;
+                grid-template-columns: 1fr;
                 margin-top: 4rem;
                 padding: 4rem;
                 gap: 4rem;
                 border-radius: 1rem;
                 box-shadow: 0.4rem 0.4rem 0 #FFBE99;
 
-                .val-cont{
+                .val-content{
                     width: 100%;
                     padding-bottom: 2rem;
                     border-bottom: 0.2rem solid #262626;

@@ -1,0 +1,22 @@
+.base-card {
+    background-color: #ffffff;
+    border: 0.2rem solid #262626;
+    border-radius: 1.2rem;
+    box-shadow: 0.6rem 0.6rem 0 0.2rem #1E1E1E;
+}
+
+@media screen and (max-width: 1440px) and (min-width: 993px){
+    .base-card {
+        border: 0.2rem solid #262626;
+        border-radius: 1rem;
+        box-shadow: 0.4rem 0.4rem 0 0.1rem #1E1E1E;
+    }
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    .base-card {
+        border: 0.2rem solid #262626;
+        border-radius: 1rem;
+        box-shadow: 0.4rem 0.4rem 0 0.1rem #1E1E1E;
+    }
+}

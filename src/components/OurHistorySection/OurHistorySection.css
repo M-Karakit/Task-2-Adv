@@ -1,0 +1,120 @@
+.our-history-card {
+    padding: 15rem;
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        gap: 10rem;
+        position: relative;
+
+        .history-item {
+            display: flex;
+            align-items: center;
+            gap: 5rem;
+
+            .our-history-item {
+                width: fit-content;
+                display: flex;
+                align-items: center;
+                gap: 2rem;
+                padding: 3.034rem 5rem;
+
+                p {
+                    font-size: 6.8rem;
+                    font-weight: 700;
+                }
+            }
+
+            .text-content {
+                h3 {
+                    font-size: 2.8rem;
+                    font-weight: 700;
+                    margin-bottom: 2rem;
+                }
+
+                p {
+                    font-size: 2rem;
+                }
+            }
+        }
+    }
+}
+
+
+@media screen and (max-width: 1440px) and (min-width: 993px){
+    .our-history-card {
+        padding: 10rem;
+
+        .container {
+            gap: 8rem;
+
+            .history-item {
+                gap: 4rem;
+
+                .our-history-item {
+                    padding: 2.5rem 3.4rem;
+
+                    img {
+                        width: 6rem;
+                    }
+
+                    p {
+                        font-size: 4.8rem;
+                    }
+                }
+
+                .text-content {
+                    h3 {
+                        font-size: 2.4rem;
+                        margin-bottom: 1.6rem;
+                    }
+
+                    p {
+                        font-size: 1.6rem;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    .our-history-card {
+        padding: 5rem 4.4rem;
+        max-width: 50rem;
+        margin: 0 auto;
+
+        .container {
+            gap: 5rem;
+
+            .history-item {
+                display: flex;
+                flex-direction: column;
+                gap: 4rem;
+
+                .our-history-item {
+                    padding: 2rem 2.4rem;
+
+                    img {
+                        width: 5rem;
+                    }
+
+                    p {
+                        font-size: 3.8rem;
+                    }
+                }
+
+                .text-content {
+                    h3 {
+                        font-size: 2.2rem;
+                        margin-bottom: 1.2rem;
+                    }
+
+                    p {
+                        font-size: 1.6rem;
+                    }
+                }
+            }
+        }
+    }
+}

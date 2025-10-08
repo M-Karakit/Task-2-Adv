@@ -1,0 +1,128 @@
+.student-learn-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5rem;
+
+    .student-learn-card {
+        padding: 5rem;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        .middle {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 6.51041667vw;
+            height: 20vw;
+            border: 0.2rem solid #262626;
+            border-top: none;
+            border-radius: 0 0 1.2rem 1.2rem;
+        }
+
+        .student-img {
+            position: relative;
+            z-index: 1;
+            margin-bottom: 5rem;
+
+            img {
+                width: 100%;
+            }
+        }
+
+        .title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .sub-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-top: 2rem;
+        }
+    }
+}
+
+@media screen and (max-width: 1440px) and (min-width: 993px){
+    .student-learn-cards {
+        gap: 4rem;
+
+        .student-learn-card {
+            padding: 2.77777778vw;
+
+            .middle {
+                width: 7.15277778vw;
+                height: 19.5833333vw;
+                border-radius: 0 0 1rem 1rem;
+            }
+
+            .student-img {
+                position: relative;
+                z-index: 1;
+                margin-bottom: 4rem;
+                width: 100%;
+                
+
+                img {
+                    width: 100%;
+                    max-height: 15.2777778vw;
+                }
+            }
+
+            .title {
+                font-size: 2.4rem;
+            }
+
+            .sub-title {
+                font-size: 1.6rem;
+                margin-top: 1.4rem;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 992px) and (min-width: 300px){
+    .student-learn-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 3rem;
+
+        .student-learn-card {
+            padding: 3rem;
+            margin: 0 auto;
+
+            .middle {
+                min-width: 9.3rem;
+                min-height: 23.7rem;
+                border-radius: 0 0 1rem 1rem;
+            }
+
+            .student-img {
+                position: relative;
+                z-index: 1;
+                margin-bottom: 3rem;
+                width: 76.4102564vw;
+                max-width: 29.8rem;
+                
+
+                img {
+                    width: 100%;
+                    max-height: 19.1rem;
+                }
+            }
+
+            .title {
+                font-size: 2.2rem;
+            }
+
+            .sub-title {
+                font-size: 1.6rem;
+                margin-top: 1rem;
+                max-width: 29.8rem;
+            }
+        }
+    }
+}

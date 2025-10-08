@@ -67,7 +67,7 @@ const OurTestimonialSection = () => {
 
 
   return (
-    <Section>
+    <Section className='testimonial-section'>
         <SectionHeader
             lable={'Their Happy Words 🤗'}
             title={'Our Testimonials'}
